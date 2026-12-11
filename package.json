@@ -1,0 +1,29 @@
+{
+  "name": "algoritmia-js",
+  "version": "1.0.0",
+  "description": "20 ejercicios de algoritmia en JavaScript basados en aprendejavascript.dev",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "test:01": "node --test tests/ejercicio-01.test.js",
+    "test:02": "node --test tests/ejercicio-02.test.js",
+    "test:03": "node --test tests/ejercicio-03.test.js",
+    "test:04": "node --test tests/ejercicio-04.test.js",
+    "test:05": "node --test tests/ejercicio-05.test.js",
+    "test:06": "node --test tests/ejercicio-06.test.js",
+    "test:07": "node --test tests/ejercicio-07.test.js",
+    "test:08": "node --test tests/ejercicio-08.test.js",
+    "test:09": "node --test tests/ejercicio-09.test.js",
+    "test:10": "node --test tests/ejercicio-10.test.js",
+    "test:11": "node --test tests/ejercicio-11.test.js",
+    "test:12": "node --test tests/ejercicio-12.test.js",
+    "test:13": "node --test tests/ejercicio-13.test.js",
+    "test:14": "node --test tests/ejercicio-14.test.js",
+    "test:15": "node --test tests/ejercicio-15.test.js",
+    "test:16": "node --test tests/ejercicio-16.test.js",
+    "test:17": "node --test tests/ejercicio-17.test.js",
+    "test:18": "node --test tests/ejercicio-18.test.js",
+    "test:19": "node --test tests/ejercicio-19.test.js",
+    "test:20": "node --test tests/ejercicio-20.test.js"
+  }
+}
